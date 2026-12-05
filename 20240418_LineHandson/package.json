@@ -12,7 +12,7 @@
     "open": "clasp open"
   },
   "devDependencies": {
-    "@babel/core": "^7.14.3",
+    "@babel/core": "^7.29.6",
     "@babel/preset-typescript": "^7.24.1",
     "@google/clasp": "^2.4.2",
     "@types/babel__core": "^7.20.5",
